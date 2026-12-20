@@ -14,7 +14,7 @@ Some analyses of interview questions for AI Infra
 | 分布式通信 | 集合通信、NCCL、RDMA、网络拓扑 | 0 |
 | 训练系统 | 数据并行、张量并行、流水线并行、ZeRO、FSDP | 0 |
 | [推理与服务](#推理与服务) | Prefill、Decode、KV Cache、量化、请求调度 | 1 |
-| 算子与编译优化 | 算子融合、Triton、计算图、编译器优化 | 0 |
+| [算子与编译优化](#算子与编译优化) | FlashAttention、算子融合、Triton、计算图、编译器优化 | 1 |
 | 集群与性能排查 | 资源调度、容错、性能分析、线上故障定位 | 0 |
 
 ## 题目目录
@@ -22,3 +22,7 @@ Some analyses of interview questions for AI Infra
 ### 推理与服务
 
 - [Q0001 · 为什么在长文本场景下，分开调度 Prefill 和 Decode 通常效果更好？](questions/inference/Q0001-prefill-decode-scheduling.md)
+
+### 算子与编译优化
+
+- [Q0002 · FlashAttention 主要省了什么？在 Decode 阶段一定能明显加速吗？](questions/kernels-compilers/Q0002-flashattention-decode.md)
