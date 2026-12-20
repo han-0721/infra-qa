@@ -13,7 +13,7 @@
 | [训练系统](#训练系统) | 数据并行、张量并行、流水线并行、专家并行、ZeRO、FSDP | 1 |
 | [推理与服务](#推理与服务) | Prefill、Decode、KV Cache、量化、请求调度 | 2 |
 | [算子与编译优化](#算子与编译优化) | FlashAttention、算子融合、Triton、计算图、编译器优化 | 1 |
-| 集群与性能排查 | 资源调度、容错、性能分析、线上故障定位 | 0 |
+| [集群与性能排查](#集群与性能排查) | 扩缩容、故障恢复、OOM 降级、性能分析 | 1 |
 
 ## 题目目录
 
@@ -33,3 +33,7 @@
 ### 算子与编译优化
 
 - [Q0002 · FlashAttention 主要省了什么？在 Decode 阶段一定能明显加速吗？](questions/kernels-compilers/Q0002-flashattention-decode.md)
+
+### 集群与性能排查
+
+- [Q0006 · 推理集群如何平滑扩缩容和故障恢复？遇到 GPU OOM 怎么自动降级？](questions/cluster-performance/Q0006-inference-scaling-recovery-oom.md)
