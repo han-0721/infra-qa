@@ -12,12 +12,16 @@ Some analyses of interview questions for AI Infra
 | GPU 与 CUDA | GPU 架构、存储层次、线程调度、访存优化 | 0 |
 | 模型与框架基础 | Transformer、Attention、PyTorch、自动微分 | 0 |
 | 分布式通信 | 集合通信、NCCL、RDMA、网络拓扑 | 0 |
-| 训练系统 | 数据并行、张量并行、流水线并行、ZeRO、FSDP | 0 |
+| [训练系统](#训练系统) | 数据并行、张量并行、流水线并行、专家并行、ZeRO、FSDP | 1 |
 | [推理与服务](#推理与服务) | Prefill、Decode、KV Cache、量化、请求调度 | 1 |
 | [算子与编译优化](#算子与编译优化) | FlashAttention、算子融合、Triton、计算图、编译器优化 | 1 |
 | 集群与性能排查 | 资源调度、容错、性能分析、线上故障定位 | 0 |
 
 ## 题目目录
+
+### 训练系统
+
+- [Q0003 · 张量并行、流水线并行、专家并行各自解决什么问题？跨机带宽紧张时怎么取舍？](questions/training/Q0003-tp-pp-ep.md)
 
 ### 推理与服务
 
