@@ -1,7 +1,5 @@
 # AI Infra 面试问答
 
-Some analyses of interview questions for AI Infra
-
 按考点整理面试问题，方便面试前快速复习。每题先用一句话回答，再解释关键原理。涉及性能取舍时，说明结论在什么条件下成立。
 
 ## 分类索引
