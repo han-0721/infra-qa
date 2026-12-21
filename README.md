@@ -11,7 +11,7 @@
 | [模型与框架基础](#模型与框架基础) | Transformer、Attention、PyTorch、自动微分 | 1 |
 | [分布式通信](#分布式通信) | 集合通信、NCCL、RDMA、网络拓扑 | 1 |
 | [训练系统](#训练系统) | 数据并行、张量并行、流水线并行、专家并行、ZeRO、FSDP | 1 |
-| [推理与服务](#推理与服务) | Prefill、Decode、KV Cache、量化、请求调度、投机解码 | 4 |
+| [推理与服务](#推理与服务) | Prefill、Decode、KV Cache、量化、请求调度、投机解码 | 5 |
 | [算子与编译优化](#算子与编译优化) | FlashAttention、算子融合、Triton、计算图、编译器优化 | 1 |
 | [集群与性能排查](#集群与性能排查) | 扩缩容、故障恢复、OOM 降级、性能分析 | 1 |
 
@@ -35,6 +35,7 @@
 - [Q0005 · 跨机 PD 分离时，KV Cache 逐层传还是整块传？怎么降低 TTFT？](questions/inference/Q0005-pd-kv-transfer-ttft.md)
 - [Q0007 · Continuous Batching 和离线固定组批有什么区别？](questions/inference/Q0007-continuous-vs-static-batching.md)
 - [Q0008 · 投机解码（Speculative Decoding）为什么能加速？](questions/inference/Q0008-speculative-decoding.md)
+- [Q0010 · KV Cache 量化到 INT8 有哪些收益和风险？](questions/inference/Q0010-int8-kv-cache.md)
 
 ### 算子与编译优化
 
