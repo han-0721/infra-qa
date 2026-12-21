@@ -8,7 +8,7 @@
 | --- | --- | ---: |
 | 计算机基础与系统编程 | Linux、进程与线程、内存管理、C++、Python | 0 |
 | GPU 与 CUDA | GPU 架构、存储层次、线程调度、访存优化 | 0 |
-| 模型与框架基础 | Transformer、Attention、PyTorch、自动微分 | 0 |
+| [模型与框架基础](#模型与框架基础) | Transformer、Attention、PyTorch、自动微分 | 1 |
 | [分布式通信](#分布式通信) | 集合通信、NCCL、RDMA、网络拓扑 | 1 |
 | [训练系统](#训练系统) | 数据并行、张量并行、流水线并行、专家并行、ZeRO、FSDP | 1 |
 | [推理与服务](#推理与服务) | Prefill、Decode、KV Cache、量化、请求调度、投机解码 | 4 |
@@ -16,6 +16,10 @@
 | [集群与性能排查](#集群与性能排查) | 扩缩容、故障恢复、OOM 降级、性能分析 | 1 |
 
 ## 题目目录
+
+### 模型与框架基础
+
+- [Q0009 · GQA 和 MHA 有什么区别？](questions/models-frameworks/Q0009-gqa-vs-mha.md)
 
 ### 分布式通信
 
